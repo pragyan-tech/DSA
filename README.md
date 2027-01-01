@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pragyan-tech/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/pragyan-tech/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/pragyan-tech/DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/pragyan-tech/DSA/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/pragyan-tech/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/pragyan-tech/DSA-practice/tree/master/0704-binary-search) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/pragyan-tech/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -647,4 +648,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/pragyan-tech/DSA/tree/master/0287-find-the-duplicate-number) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/pragyan-tech/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
